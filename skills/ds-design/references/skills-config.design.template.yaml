@@ -1,0 +1,11 @@
+# Add this block to arise-specs/.appse/skills-config.yaml (ds-design and ds-review read it).
+# Never put passwords, API keys or tokens in this file.
+
+design:
+  tool: ""                                      # paper | figma — the one design tool the team draws in
+  system:
+    doc: "handbook/design-system/index.md"      # the rules: tokens, components, how to use them
+    layout: "handbook/design-system/layout.md"  # the app shell every screen starts from
+    file: ""                                    # the design-system file in the tool — Paper: the file's name · Figma: the library file's link
+  product_file: ""                              # where feature screens are drawn — Paper: the file's name · Figma: the file's link
+  notes_path: "handbook/design/handoffs"        # where design notes and design reviews are saved

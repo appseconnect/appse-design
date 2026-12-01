@@ -1,8 +1,8 @@
 {
   "name": "appse-design",
   "displayName": "appse ai Design",
-  "version": "2.0.3",
-  "description": "Product Design — reserved. ds-* skills will be added in a future release.",
+  "version": "2.1.0",
+  "description": "Product Design — design a feature (UX, then UI) in Paper or Figma and check it against the design system: ds-design, ds-review.",
   "author": {
     "name": "appse ai",
     "email": "eng@appse.ai"
