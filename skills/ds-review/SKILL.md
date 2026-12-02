@@ -11,7 +11,8 @@ description: >
   design. Trigger on "check the design", "review the design", "design review", "design QA",
   "is this design ready", "does this match the design system", "check this Figma", "check
   this Paper file", "audit the screens", or "ds-review". To draw or change screens, use
-  ds-design. The feasibility "design check" on a Feature doc is /pm-feature.
+  ds-design. To build the design as a clickable prototype, use ds-prototype. The feasibility
+  "design check" on a Feature doc is /pm-feature.
 ---
 
 # ds-review — Check a design
@@ -116,6 +117,7 @@ Do not edit the design, the design note, the EPIC or the Feature doc.
 > **What's next.**
 > - {Not ready / a few things to fix} → fix them with `/ds-design {epic}/{feature} update`, then run this again
 > - {Ready to build} → ask your PM to put the link in the EPIC's **UX** section (`/pm-epic {epic}`), and tell Engineering the screens are ready
+> - {Ready to build} → build it as a clickable prototype with mock data → `/ds-prototype {epic}/{feature}`
 > - {n} questions are for the PM: {list or 'none'}"
 
 ---

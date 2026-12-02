@@ -9,7 +9,8 @@ description: >
   the link, ready for the PM to put in the EPIC. Trigger on "design this feature", "design the
   UI for …", "design the UX for …", "create screens for …", "mock up …", "wireframe …",
   "draw this in Paper", "draw this in Figma", "ds-design", or "which design tool do we use".
-  To check a finished design, use ds-review.
+  To check a finished design, use ds-review. To build it as a clickable prototype, use
+  ds-prototype.
 ---
 
 # ds-design — Design a feature (UX, then UI)
@@ -169,6 +170,7 @@ Run **fumadocs-formatting** before saving.
 >
 > **What's next.**
 > - Check it before anyone builds from it → `/ds-review {epic}/{feature}`
+> - Build it as a clickable prototype with mock data → `/ds-prototype {epic}/{feature}`
 > - Ask your PM to put the link in the EPIC's **UX** section → `/pm-epic {epic}`
 > - {n} open questions are in the note for the PM: {list or 'none'}"
 

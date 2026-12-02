@@ -1,0 +1,5 @@
+# Add this block to arise-specs/.appse/skills-config.yaml (ds-prototype-init and ds-prototype read it).
+# Never put passwords, API keys or tokens in this file.
+
+prototype:
+  repo: ""        # the prototype project's folder name, beside arise-specs — e.g. arise-prototype

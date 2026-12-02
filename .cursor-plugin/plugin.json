@@ -1,14 +1,14 @@
 {
   "name": "appse-design",
   "displayName": "appse ai Design",
-  "version": "2.1.0",
-  "description": "Product Design — design a feature (UX, then UI) in Paper or Figma and check it against the design system: ds-design, ds-review.",
+  "version": "2.2.0",
+  "description": "Product Design — design a feature (UX, then UI) in Paper or Figma, check it against the design system, and build it as a clickable Next.js prototype with mock data: ds-design, ds-review, ds-prototype-init, ds-prototype.",
   "author": {
     "name": "appse ai",
     "email": "eng@appse.ai"
   },
   "repository": "https://github.com/appseconnect/appse-design",
-  "keywords": ["design", "ux", "design-system"],
+  "keywords": ["design", "ux", "design-system", "prototype"],
   "requires": ["appse-core"],
   "skills": "./skills/"
 }
