@@ -6,9 +6,11 @@ description: >
   Figma — and builds them in the team's prototype project following that project's own rules:
   screens, components, mock data and the full, empty, loading and error states. No real API
   calls. Saves a short prototype note with how to run it. Works on one feature, a whole EPIC
-  or one user story. Trigger on "prototype this feature", "build the prototype", "design to
+  or one user story — and, when you give one, on just the screens behind a Figma link or a
+  Paper page or artboard name. Trigger on "prototype this feature", "build the prototype", "design to
   prototype", "implement the design in the prototype", "make this design clickable",
-  "prototype this epic", "prototype this story", or "ds-prototype". To set up the prototype
+  "prototype this epic", "prototype this story", "prototype this artboard", "prototype this
+  Figma link", or "ds-prototype". To set up the prototype
   project, use ds-prototype-init. To draw the screens first, use ds-design.
 ---
 
@@ -32,6 +34,15 @@ build new.
 /ds-prototype {epic}/{feature} story {n}   ← one user story
 /ds-prototype {epic}/{feature} update      ← change what is already built
 ```
+
+Optional, after any form with a feature: **a link to a Figma frame or page, or the name of a
+Paper page or artboard**. It says which screens to build.
+
+```
+/ds-prototype {epic}/{feature} {link, or page or artboard name}
+```
+
+The feature is always needed — the Feature doc says what the screens must do.
 
 ---
 
@@ -59,7 +70,12 @@ Load `handbook/product/epics/{epic}/features/{feature}.md` and the design note
 | Found | Do |
 |---|---|
 | No Feature doc | Stop: "This needs a Feature doc first → `/pm-feature`." |
-| No design note | Stop: "This needs a design first → `/ds-design {epic}/{feature}`." |
+| No design note, and no link or name given | Stop: "This needs a design first → `/ds-design {epic}/{feature}`. Or give me the screens: {Paper: 'the page or artboard name' · Figma: 'paste the link'}." |
+| No design note, but a link or a name was given | Build from that. Say once: "There is no design note for this yet — `/ds-design` writes one." |
+| A design note, and a link or a name was given | Build only the screens behind the link or name. Say which screens in the note are left out |
+| A link or a name, but no feature named | Ask which feature it is for. Do not build without one |
+| The link is for the other tool (a Figma link, but the team uses Paper) | Say what the setting is. Build from it only on a clear yes, and note it in the prototype note |
+| The name matches no page or artboard, or more than one | Show what you found and ask which one |
 | No design review, or the latest one has open **must fix** items | Warn: "The design is not checked yet — screens may change." Go on only on a yes |
 | A prototype note already exists (`{feature}-prototype.md`) | Treat the run as `update` — load the note, change only what is asked |
 
@@ -72,9 +88,18 @@ must do.
 
 ## Step 2 — Read the design
 
-Take the screens and their states from the design note. Then read each screen from the tool
+Take the screens and their states from the design note — or, when a link or a name was
+given, from that page, frame or artboard and everything inside it. A page gives every screen
+on it; an artboard or frame gives that one screen. Then read each screen from the tool
 through its MCP server — exact sizes, colours, spacing and text. Never read values from a
 screenshot. Follow `references/build-guide.md`.
+
+List the screens you found and confirm before planning:
+
+> "I found {n} screens for **{title}** in {tool}: {names}. I'll plan the build from these."
+
+No design note → the states are not written down anywhere. Work them out from the screen
+names and the Feature doc, and list every state that has no drawn screen as a gap in Step 3.
 
 ## Step 3 — Build plan
 

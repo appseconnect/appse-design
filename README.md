@@ -7,7 +7,7 @@ Product Design skills for appse ai. Requires `appse-core`.
 | `/ds-design {epic}/{feature}` | Design one feature — the flow first, then the screens — in the team's design tool | Screens in Paper or Figma · `handbook/design/handoffs/{epic}/{feature}.md` |
 | `/ds-review {epic}/{feature}` | Check a design before anyone builds from it. Read-only | `handbook/design/handoffs/{epic}/{feature}-review-{YYYY-MM-DD}.md` |
 | `/ds-prototype-init` | Set up the team's prototype project once — use the one you have, or create a new one | `prototype` in `arise-specs/.appse/skills-config.yaml` · a new Next.js project, only when asked |
-| `/ds-prototype {epic}/{feature}` | Build a designed feature as a clickable prototype with mock data — one feature, a whole EPIC or one story | Screens in the prototype project · `handbook/design/handoffs/{epic}/{feature}-prototype.md` |
+| `/ds-prototype {epic}/{feature}` | Build a designed feature as a clickable prototype with mock data — one feature, a whole EPIC or one story. Optional: a Figma link, or a Paper page or artboard name, to say which screens | Screens in the prototype project · `handbook/design/handoffs/{epic}/{feature}-prototype.md` |
 
 ## Which tool
 

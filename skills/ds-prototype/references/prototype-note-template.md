@@ -3,7 +3,7 @@ title: "{Feature title} — prototype"
 description: "{One line: what you can click through in this prototype}"
 ---
 
-**Feature:** [{feature title}](/product/epics/{epic}/features/{feature}) · **Design:** [design note](/design/handoffs/{epic}/{feature}) · **Status:** {Draft · Ready to show} · **Updated:** {YYYY-MM-DD} · **Owner:** Product Designer
+**Feature:** [{feature title}](/product/epics/{epic}/features/{feature}) · **Design:** {[design note](/design/handoffs/{epic}/{feature}) · or the link, or the page or artboard name, when there is no note} · **Status:** {Draft · Ready to show} · **Updated:** {YYYY-MM-DD} · **Owner:** Product Designer
 
 ## How to run
 
