@@ -66,6 +66,14 @@ Load `handbook/product/epics/{epic}/features/{feature}.md`, and from its EPIC
 
 Read every story, every acceptance criterion and every scenario. They are the brief.
 
+## Step 1b — Start in the feature's workspace
+
+Run **ensure-worktree** (`conventions/branches.md`, appse-core) for `{epic}/{feature}`
+before anything is saved. Already in that feature's worktree → carry on without a word.
+Not in one → ask once whether to set it up; on a yes, `/worktree-start` runs and the
+files from this skill are saved inside the new worktree. On a no, carry on where you
+are and say where the files will be saved.
+
 ## Step 2 — Read the design system
 
 Read what Step 0 found, in this order. A later source never overrides an earlier one.
