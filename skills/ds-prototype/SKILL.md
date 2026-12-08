@@ -161,6 +161,19 @@ Run **fumadocs-formatting** before saving.
 
 ---
 
+## Before you finish — offer cleanup
+
+After the save and the report, run **offer-worktree-cleanup** (`conventions/branches.md`,
+appse-core). This is the last skill the Product Designer runs on a feature, so it is the moment to ask.
+
+- The work is merged and nothing is left unsaved → offer to remove the workspace
+  (`/worktree-cleanup`). Remove it only on a yes.
+- Not merged yet, or changes are not saved to the server → do not offer. Say in one
+  line what is still to do, and that `/worktree-cleanup` comes after it.
+- Not in a worktree → skip this without a word.
+
+---
+
 ## Output Rules
 
 - Mock data only. No real API calls, no real customer data, no passwords, keys or tokens.
