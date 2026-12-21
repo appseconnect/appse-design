@@ -94,6 +94,12 @@ save. Never touch any other block in the file.
 
 On no: "Setup is not finished — `/ds-prototype` needs this setting to run."
 
+Then add the project to the workspace file. Find `arise-workspace.code-workspace` beside
+`arise-specs` and follow **Writing the workspace file** in `conventions/workspace.md`
+(appse-core): add the project's folder if it is not there, ask before writing, and never
+remove or change a folder that is already there. No workspace file → skip this, and say
+`/design-setup` creates it.
+
 > "The prototype project is **{repo}**, and it runs.
 >
 > **What's next.**
@@ -107,6 +113,7 @@ On no: "Setup is not finished — `/ds-prototype` needs this setting to run."
 
 - One prototype project per team. The setting decides, not what is on this machine.
 - Only the project's folder name goes in the config. No paths, links, passwords, keys or tokens.
+- The only change to the workspace file is adding this project's folder.
 - Never change files in an existing project. Never create a remote, never push.
 - Always write **appse ai** — lowercase, with a space. Made-up data only.
 - User-facing text follows `conventions/plain-english.md`.
